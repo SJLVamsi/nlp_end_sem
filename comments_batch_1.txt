@@ -1,0 +1,1503 @@
+TOTAL COMMENTS IN THIS FILE: 500
+==================================================
+
+COMMENT 1:
+thanks for your advice to children
+------------------------------
+COMMENT 2:
+mujhe ai ml ke liye kon sa laptop lena chahiye agar cloud par model train karna ho aur kya dedicated gpu laptop me jaruri hai
+------------------------------
+COMMENT 3:
+575 lakh ka cash prize internship with hpcl – mast opportunity hai video pls
+------------------------------
+COMMENT 4:
+suggest a best gaming performance centric laptop under 13 lakh inr
+------------------------------
+COMMENT 5:
+chapter 10 is missing in your javascript notes
+------------------------------
+COMMENT 6:
+harry bhai new video ni aari ma roz check krta hun
+------------------------------
+COMMENT 7:
+yaar maine jo laptop liya hai lenovo thinkbook 16 g6 usme toh u processor hai aur jo harry bhai ne bola usme toh hs processor hai same price me mai fass gya kya was it a bad deal
+------------------------------
+COMMENT 8:
+harrybhai
+------------------------------
+COMMENT 9:
+bhaii aap hi bata do konsa laptop leee
+------------------------------
+COMMENT 10:
+harry bhi 2025 ma web development sekna kisa ha
+------------------------------
+COMMENT 11:
+please make game engen course
+------------------------------
+COMMENT 12:
+be mechanical engineering konsa lena chahiye mcbook m2 ya asusu
+------------------------------
+COMMENT 13:
+please suggest best budget laptop for data analytics for freelancing
+------------------------------
+COMMENT 14:
+2216 i'm going for asus vivobook 15
+------------------------------
+COMMENT 15:
+infinix zero book series zl12 laptop (12th gen core i5/ 16gb/ 512gb ssd/ win 11 home)" ye kasa ha bhaiya bata doo
+------------------------------
+COMMENT 16:
+sir e-commerce website me pus notification lagana hai example purchase order ka notification cancel complete hold any order status pus notification wordpress website mein kaise lagayenge
+------------------------------
+COMMENT 17:
+sir i already bought lenavo yoga slim 7 i5 ultra is that good
+------------------------------
+COMMENT 18:
+good
+------------------------------
+COMMENT 19:
+recommend laptops pasand ny aya bhai
+------------------------------
+COMMENT 20:
+bhai apka data analytics ka course hay kya
+------------------------------
+COMMENT 21:
+harrybhai
+------------------------------
+COMMENT 22:
+hii bhaiya main abhi 1st year main hoon mujhe software developer banna hai roadmap bali vdo banae a
+------------------------------
+COMMENT 23:
+gpu nvidia rtx 5080 also preferred
+------------------------------
+COMMENT 24:
+book 4 i5 40000 me mil rha hain
+------------------------------
+COMMENT 25:
+kaun kaun rgpv se hai
+------------------------------
+COMMENT 26:
+mughe english bolni kesi aayegi kya karu plz tell me (thodi bhaot aati hea bs biggner vali)
+------------------------------
+COMMENT 27:
+web development in 2025/2026
+------------------------------
+COMMENT 28:
+bhai nanogpt par tutorial create karo please wo andrej wala (in hindi)
+------------------------------
+COMMENT 29:
+ai make full course
+------------------------------
+COMMENT 30:
+hello bro i’ve just stepped into flutter… i started a course by paying 60k and now i’m feeling stressed after seeing reviews about flutter on the internet if i don’t get placement then both my 60k and time will be wasted… tell me your personal experience with flutter — if i learn strong application development and master it completely does flutter have a future
+------------------------------
+COMMENT 31:
+bhaiya anyone suggest me how is asus laptop i want to by this is good i am student from ai and ml it's good for me
+------------------------------
+COMMENT 32:
+processor in-depth knowledge harry
+------------------------------
+COMMENT 33:
+sir please data analysis course bhi lao for machine learning 1) numpy 2) panda 3) matplotlib 4) seaborn please you are the only one to whome we can look up to
+------------------------------
+COMMENT 34:
+bhai koi batayega ki aiml ke liye dedicated gpu wale laptop must hai kya
+------------------------------
+COMMENT 35:
+any laptop suggestion for mechanical engineer student under 45k
+------------------------------
+COMMENT 36:
+bhaiya ye acer aspire 14 i5 h processor hai or inki price h 43k buy karni chahiye yaa nhi
+------------------------------
+COMMENT 37:
+mire koch parsnal pic gye hain is ka koi tareeka batye plz bohat koshish kia but nhi aye thora help kro main feec bharne k lye tayar hon aap jo mango plz bhai
+------------------------------
+COMMENT 38:
+woww brother codewithharry thanks for the ultimate quote
+------------------------------
+COMMENT 39:
+best video
+------------------------------
+COMMENT 40:
+please ai/ml course
+------------------------------
+COMMENT 41:
+harry bro i am from pakistan so you new video for wordpress plzzz
+------------------------------
+COMMENT 42:
+bro make new course on python dsa from beginner to pro
+------------------------------
+COMMENT 43:
+bhaiya lenovo yoga slim 6 i5 13500h kaisa rahega under 65k for a cse student
+------------------------------
+COMMENT 44:
+harry bahi i am from pakistan and i am trying to buy your data science course but i cant buy it i am trying help meeeeee
+------------------------------
+COMMENT 45:
+sir data science ka online course krne per placement hojyega kya sir pls clear my doubt pls pls
+------------------------------
+COMMENT 46:
+sir i am preparing for big tech company sde 1 role how much lld i have to learn and solve a lld problem how line(like range 50-80) is acceptable
+------------------------------
+COMMENT 47:
+i am using android studio but i wanna choose asus or dell laptop only but wo sheets me thodi kamm option hey also i am not clear about ssd kitne kaa lein like 512gb is in my budget lekin agar sufficient nahi hogi toh 1tb kaa lena padegaa what do you say
+------------------------------
+COMMENT 48:
+hi harry can i buy your data science course from pakistan
+------------------------------
+COMMENT 49:
+i can’t stop replaying this
+------------------------------
+COMMENT 50:
+course for java please with new style like c and python
+------------------------------
+COMMENT 51:
+harry bhai can you please promote my extension its my first chrome web extension
+------------------------------
+COMMENT 52:
+laravel tutorial ke uper video banao
+------------------------------
+COMMENT 53:
+bhaiya mujhe freelancing karni hai mujhe nhi pata kese kya karte hai to aap ek pure youtube samaj logo se hatkar jo freelancing ki video bana rakhi hai unse hatkar ek video banao freelancing mai actually mai kya krna hota hai and kya kya issue aate hai aur jo reality h vo bana do please bhaiya please ya ek course bana do plese bhaiya ji please aap pr ek trust hai kyuki mai apka #sigmawebdevelopment course seekh raha hu and aapse acha kisi ne nhi padhaya ya boldo samjahya to plese ek course bana do please i humbly request to you bhaiya ji
+------------------------------
+COMMENT 54:
+dada main 12 th students hu best starting programming laptop for me suggest koro mai tumhara free course ka video dekhi hai 15 plus web designing ka please suggest dada
+------------------------------
+COMMENT 55:
+harry bhaiya mujhe laptop editing study lecture attend krne ke liye lena haii budget 50k hai koii btaa skte haii
+------------------------------
+COMMENT 56:
+very helpful video bhai thank you
+------------------------------
+COMMENT 57:
+you didn't talk about display quality should laptop screen have 100 srgb or not
+------------------------------
+COMMENT 58:
+harry bhaya 1 latest dsa video banao na one-short
+------------------------------
+COMMENT 59:
+sir asus expertbook p1 under 50k kaisa laptop hai weding video editing and photo editing
+------------------------------
+COMMENT 60:
+harry vai kotlin course start ki jiye please
+------------------------------
+COMMENT 61:
+pls recommend best for people who are beginners and want to become an ai ml engineer
+------------------------------
+COMMENT 62:
+buy zebronics its best in price with powerfull specs
+------------------------------
+COMMENT 63:
+why not a single dell laptop you consider
+------------------------------
+COMMENT 64:
+harry bhai ek java coding ka full course video denge
+------------------------------
+COMMENT 65:
+sir online shopping side ko hack kiya ja sakta hai
+------------------------------
+COMMENT 66:
+hello can someone tell me which is the best laptop under 40-45k btw i want laptop for college making notes and some trading plz suggest me the best which work for a long time
+------------------------------
+COMMENT 67:
+mere pas laptop nhi hai phone se coding sikhna chahata hu par replit par repl nhi ban raha please help
+------------------------------
+COMMENT 68:
+harry bhai ek problem ko resolve kar do mere liye wo problem hai jab mai koi bhi online picture leta hu jaise shutter stock jaise website se aur mai code mai uska url dalta hu to wo image appear nahi hota hai bhai agle video me mera problem resolve kar do na aur uska karan bhi bata dena ye sab html me hai
+------------------------------
+COMMENT 69:
+bash-scripting ka full course dal do
+------------------------------
+COMMENT 70:
+i'm buying the same loq laptop but the i5 12th gen hx processor h with 3050 6gb vram kya main ye wala variant le sakta hu iss time pe dsa karna hai aur other language bhi lenovo loq 2024 12th gen intel core i5-12450hx nvidia rtx 3050 6gb (16gb ram/512gb ssd/156" (396cm)/windows 11/office home 2024/100 srgb/3 mon game pass/grey/24kg) 83gs00lnin gaming laptop please reply
+------------------------------
+COMMENT 71:
+love you harry bhai
+------------------------------
+COMMENT 72:
+love you sir
+------------------------------
+COMMENT 73:
+vote for c course
+------------------------------
+COMMENT 74:
+codewithharry is the best youtube channel in the world to explain any course in hindi
+------------------------------
+COMMENT 75:
+apne hp ka laptop dell ka laptop add kiu nhi kia aap mujhe btadoge mi meko konsa laptop lena chahiye acer acha hai mujhe rcc stracture me jana hai jjisme autocad etabs staad pro ye sb use krne pdenge
+------------------------------
+COMMENT 76:
+hello harry bhai main aapko dil se thank you bolna chahta hoon aapke videos ne mujhe bahut kuch sikhaya hai aur programming samajhna mere liye aasan bana diya aap jaise teacher milna bahut badi baat hoti hai aapki wajah se mujhe coding seekhne ka confidence mila aise hi videos banate rahiye aap jaise log hi naye learners ke liye inspiration hote hain thank you so much for everything bhai"
+------------------------------
+COMMENT 77:
+hary bhi can i take acer aspire lite amd ryzen 5 5625u 16gb /512gb
+------------------------------
+COMMENT 78:
+thanks for the best information
+------------------------------
+COMMENT 79:
+i have one doubt if anyone could clarify here if i buy the data science job ready course can i access that course in multiple devices
+------------------------------
+COMMENT 80:
+9m subscriber its your hardwork
+------------------------------
+COMMENT 81:
+sir please wk kotlin course le aayiye
+------------------------------
+COMMENT 82:
+then macbook air m2 acha nhi h
+------------------------------
+COMMENT 83:
+sir minimum requirements for a gpu that can run a simple transformer model type because i hear that some models like pytorch model bert do not run on the same old gpu or support
+------------------------------
+COMMENT 84:
+bhaiya mai class 7 me abhi padh rha hun aur mai apka sara video dekhta hun aur mai graphics designercoding aur bhi bahot sara cheez aap se hi sikha hun bhaiya
+------------------------------
+COMMENT 85:
+2110 dhul saaf karao 2200 khud ke paise se karo
+------------------------------
+COMMENT 86:
+ap kon si class se coding sikhe ho
+------------------------------
+COMMENT 87:
+acer aspire lite laptop kessa hai students ke liye harry bhaiya
+------------------------------
+COMMENT 88:
+bhai mujhe gaming or data science ke liye laptop chahiye us ke liye asus tuf a15 soch raha hu toh acha rahe ga please koi help kare ga ya koi or laptop under 55 to 60 thousand suggest kare
+------------------------------
+COMMENT 89:
+vote for java course
+------------------------------
+COMMENT 90:
+harry bhai pls java full course
+------------------------------
+COMMENT 91:
+harry
+------------------------------
+COMMENT 92:
+sir java se app kaise banaye full playlist bana do pure youtube par nahi hai
+------------------------------
+COMMENT 93:
+my parents are the exact opposite i wanted a pc or laptop since i was in class6-7 there was a old tohhiba laptop in my home(like from 2012) and i used to use that a year or two after that broke (it ran for like 8-9 years ) i started getting interested in coding and programming i asked for a laptop and got a lecture in return when i was in 11thi started tutoring a relative i slowly saved up the money after my 12th exams and university admissionsi finally got permission to buy one i only had like 30k and my parents gave me another 10k so i bought a second hand laptop now i'm learning coding from your videos thanks bro
+------------------------------
+COMMENT 94:
+hi harry bhai i'm from pakistan and i really want to buy your web development course however the payment system only supports indian methods is there any way for international students like me to purchase the course please consider adding support for international payments like paypal or card thank you and lots of love from pakistanvv
+------------------------------
+COMMENT 95:
+hi harry bhai i'm from pakistan and i really want to buy your web development course however the payment system only supports indian methods is there any way for international students like me to purchase the course please consider adding support for international payments like paypal or card thank you and lots of love from pakistanv
+------------------------------
+COMMENT 96:
+you cleared my all doubts
+------------------------------
+COMMENT 97:
+vote for cybersecurity course
+------------------------------
+COMMENT 98:
+who is watching after buying a laptop just like me
+------------------------------
+COMMENT 99:
+i am 18 year old learning coding almost done with html soon getting a laptop and with time i will complete web developer course but the thing is i came from non science background and my brother always i will do nothing in my life because i have no interest in studies and i don't took science and he said i will never get a job by learning only skill now i have a question will i get the job if i will learn coding i get enough skilled in coding anyone please motivate me
+------------------------------
+COMMENT 100:
+how to download vs code in android mobile
+------------------------------
+COMMENT 101:
+make a video of explaining git github from scratch explaining every term and related vs code extnstion for it
+------------------------------
+COMMENT 102:
+i am in 1st year btech cse and till date nothing such paid apps required in mac in my usecase i am using mac air m4 256 gb storage with external ssd 1 tb for just keeping non-important documents on that so i want to know that in btech does we need lot of apps that are paid in mac not in windows i purchase mac because of their durability reliability pls tell me
+------------------------------
+COMMENT 103:
+me jo laptop par khudka ai model banana chahta tha mobile par coding ak to garibi uprse demotivate
+------------------------------
+COMMENT 104:
+harry broaap compiler construction per video tutorial kyun banateplease reply
+------------------------------
+COMMENT 105:
+i have purchased macbook m1 air what would you say is it worth i got it for 50k
+------------------------------
+COMMENT 106:
+sir i am sameer shukla while attempting to solve a python question i was unable to find the correct solution on my own so i used gpt for assistance could you please provide me with some guidance or strategies to improve my problem-solving skills in python
+------------------------------
+COMMENT 107:
+bro i am ai ml students which is best laptop for me bro
+------------------------------
+COMMENT 108:
+aalu khaoge
+------------------------------
+COMMENT 109:
+bhaiyaa i am from bangladesh i am a coder i love your explanation and apna college shrada khapra and i am coder now by you i learn your html css js sql python butmy python and sql is weak and i am 9 years old i am first in bangladesh h-tech park authority so can you say my name in any of your video pls i am a coder in 9 years i do so hardwork just yesterday i completed sql course
+------------------------------
+COMMENT 110:
+sir ji asus ka laptop kaisa rahega
+------------------------------
+COMMENT 111:
+hi bro can you create a laravel 12 full course from beginners to advanced for us
+------------------------------
+COMMENT 112:
+samsung galaxy book4 kaisa hai
+------------------------------
+COMMENT 113:
+i had bought a 2nd hand laptop in 2021 (purchased in 2020) with i3-1005g1 4 512500 upgraded to 8gb a/f an year as i was not that much pro in pc specs at that time (pro in phone specs at same time) and i played gta v on it ran unreal engine 5 although game didn't run after completing raw map as it was beyond the limit of my pc used android studio blender tried pubg pc free fire via emulator you can say that i make every penny to work and this pc run almost all of these so final conclusion is that if this simple laptop can do this much then anything almost anything can be done by 50-60k range laptop
+------------------------------
+COMMENT 114:
+bro my budget are under 30k which laptop is best for me
+------------------------------
+COMMENT 115:
+thank you so much bhaiya
+------------------------------
+COMMENT 116:
+which is best for cad designing
+------------------------------
+COMMENT 117:
+bro samsung book 5 pro ka suna hai
+------------------------------
+COMMENT 118:
+hello bhaiya i am in class 9th i learn python from ultimate python course and i was learn everything easily and i request to you make c course like ultimate python course
+------------------------------
+COMMENT 119:
+dear codewithharry kindly make videos on business laptops buying guide and provide suggested sheet thanks in advance good luck keep doing such suggestions videos it really helps a lot to choose
+------------------------------
+COMMENT 120:
+parent ko pareshaan nhi karenge promise
+------------------------------
+COMMENT 121:
+css ka full course le aye plz
+------------------------------
+COMMENT 122:
+hello bhai im confused btw laptops can you suggest me a laptop for 3d rendering and animation and my budget is 85k should i buy windows or mac
+------------------------------
+COMMENT 123:
+dell g15 5530 1 ghante ka battery backup deta hai
+------------------------------
+COMMENT 124:
+congratulations for 9m
+------------------------------
+COMMENT 125:
+sir 9million complete congratulations but till now i am unemployed
+------------------------------
+COMMENT 126:
+can i buy microsoft surface 12 with snapdragon x elite processor for dot net and power automate project
+------------------------------
+COMMENT 127:
+vote for ece engineering
+------------------------------
+COMMENT 128:
+mujhe game development sikhana hai vo bhi 0 se to mera first step kya hona chahiye
+------------------------------
+COMMENT 129:
+ap k sath contact kesay kryn kuch pouchna hai final year project ka
+------------------------------
+COMMENT 130:
+if anyone of u looking for trusted laptop repair centre in nehru place with minimum budget then u can contact me
+------------------------------
+COMMENT 131:
+main math mein week hun mujhe math itni acchi nahin lagti main arts se hun 12 mein do bar fail hua hun kya main data scientist ban sakta hun mathematics statistics mujhe pasand nahin hai trai kiya tha pata nahin mujhse kyon nahin ho pa raha kya main data scientist ban sakta hun agar yes to me practis ke liye ready hun long term ke liye ready main wait karunga aapke jawab ka
+------------------------------
+COMMENT 132:
+wo toh thik hai lekin paisa nhi h
+------------------------------
+COMMENT 133:
+congratulations harry bhai for 9m subscribers
+------------------------------
+COMMENT 134:
+vote for dsa course
+------------------------------
+COMMENT 135:
+sir main class 11 mai portahe but coding sikhana chahta hai kaise konsa course sikhe
+------------------------------
+COMMENT 136:
+sir main class 11 main porta huuu but main coding sikhana chahta hun kon sa course karuu
+------------------------------
+COMMENT 137:
+harry bhai congratulations on your 9m subscribers
+------------------------------
+COMMENT 138:
+bhai koi coding and programming ke liye acha sa laptop bata do budget me
+------------------------------
+COMMENT 139:
+bhai asus vivobook 15 ryzen 7 7730u sahi rahega under 45k please bhai bata do
+------------------------------
+COMMENT 140:
+i am watching python coding on your channel and problem is coming in settings of editor in system
+------------------------------
+COMMENT 141:
+sir problem in python editor settings on my system
+------------------------------
+COMMENT 142:
+sir aapki linkedin profile nhi mil rhi hai
+------------------------------
+COMMENT 143:
+congratulation bade bhaiya for 9m subscribers
+------------------------------
+COMMENT 144:
+thank you sir for your best advice
+------------------------------
+COMMENT 145:
+processor kon sa choose kree
+------------------------------
+COMMENT 146:
+social media par swadeshi trend kar raha hai toh swadeshi website builder 'zoho website builder' ke baare mein bataiye comparison and tutorials bhi
+------------------------------
+COMMENT 147:
+bro i have a challenge that you create an application for mobile that should work like replay mod of minecraft java i am a minecraft pe player and i also want to experience that thing on mobile
+------------------------------
+COMMENT 148:
+thanks harry bhai app ka sigma web development ko seeka ab mera google meh job laga 3 mahine pehele thanks once again
+------------------------------
+COMMENT 149:
+bahiya mere se baat kro please kuch problem aa rhi h coding me
+------------------------------
+COMMENT 150:
+bhai coding ke liye kitne inch ka leptop shi h rhega
+------------------------------
+COMMENT 151:
+abki bar diwali par kya gift milagea
+------------------------------
+COMMENT 152:
+9m subscribers done
+------------------------------
+COMMENT 153:
+bhaiya please we want ai-ml course
+------------------------------
+COMMENT 154:
+sound bahot slow rahta hai laptop me dolby atoms ke baare me nahi bataya build quality bhi
+------------------------------
+COMMENT 155:
+everything was explained clearly
+------------------------------
+COMMENT 156:
+i am 31 is it too late for learning programming
+------------------------------
+COMMENT 157:
+you make it easy to understand
+------------------------------
+COMMENT 158:
+this was very entertaining
+------------------------------
+COMMENT 159:
+you explained everything clearly
+------------------------------
+COMMENT 160:
+sir urdu ocr pe ek vedio bnain
+------------------------------
+COMMENT 161:
+lenovo loq ka short review dedo
+------------------------------
+COMMENT 162:
+bhaiya lenovo loq ka short review bata do plzz
+------------------------------
+COMMENT 163:
+mei to 1 year se phone se bhi coding kiya hu
+------------------------------
+COMMENT 164:
+first year students
+------------------------------
+COMMENT 165:
+bhai pls batado web development aapke youtube wale course se karu ya paid se wo mujhe free main mil gaya offer se main confused hoon kyonki aapka youtube wala jayda long laga raha hai pls reply sigma bhaiya
+------------------------------
+COMMENT 166:
+hello sir pls data science ke student ke liye koi acha laptop batao na pocket friendly
+------------------------------
+COMMENT 167:
+sir after buying a laptop what things must be check that laptop is good for coding and work properly
+------------------------------
+COMMENT 168:
+please make video on this topic how to make 2048 game in python
+------------------------------
+COMMENT 169:
+arattai app ke baare me
+------------------------------
+COMMENT 170:
+harry bahi i am from pakistan how can i get your web development course from website
+------------------------------
+COMMENT 171:
+bought lenovo legion pro 5i for ml
+------------------------------
+COMMENT 172:
+this was eye-opening
+------------------------------
+COMMENT 173:
+c type nahi bhai type c hota hai
+------------------------------
+COMMENT 174:
+even i wanted to buy a new laptop with my own money but the shit windows did stopping service of windows 10 also my device is not compatible for windows 11 thats why i have to buy a new laptop coz without that i won't be able to learn new technical things many of my assignments remain unsubmitted and also i become unaware of latest technologies and all without laptops i haven't bought it yet but let's see what to do
+------------------------------
+COMMENT 175:
+hello sir raplit kaise setput karain uspar video bnao zero to advance
+------------------------------
+COMMENT 176:
+bhai zoho pr vedio banao
+------------------------------
+COMMENT 177:
+this deserves more views
+------------------------------
+COMMENT 178:
+sir ham hp pavilion 15 laptop big billion sale mein liye hai hp ka website check karne par warranty expired dhikh raha hai 2024 mein laptop mere 30 september ko aaya aur open hoa 1 year onsite warranty tha please help kariye
+------------------------------
+COMMENT 179:
+question should i go for buying 2nd hand laptop for my bachelor degreeand then use it for 2_3 years and then change to new
+------------------------------
+COMMENT 180:
+very very very informative and educated video
+------------------------------
+COMMENT 181:
+my one question why you not include powerbi in data science course
+------------------------------
+COMMENT 182:
+suggest for digital marketing
+------------------------------
+COMMENT 183:
+how is msi thin 15 hp victus asus vivobook 15 and lenovo loq under 55k budget
+------------------------------
+COMMENT 184:
+ek chiz puchna tha mujhe ml ke liye laptop lena hai tho macbook ke plan mei hu tho ye acha deal ho sakhta hai kya agar mei macbook m4 pro lu tho jisse mujhe koi problem nhi ho ml ke liye
+------------------------------
+COMMENT 185:
+please suggest a good laptop under 60k for electronics and instrumentations engineering branch student don't want to do gaming mostly branch related works and coding may use for ml and some 3 d rendering works
+------------------------------
+COMMENT 186:
+bhai i have pc with gt 730 graphic card and i personally want mainly for gaming and youtube videos editing what should i prefer gaming laptop under 50000 or my own pc
+------------------------------
+COMMENT 187:
+hi bro i watch your python learning vedio which 5 year old and what i say you know your vedio is recommended by ai in this year too much vedio available on youtube but ai recommended your vedio that's your achievement
+------------------------------
+COMMENT 188:
+last words
+------------------------------
+COMMENT 189:
+u processor me medium lavel ka editing ho sakta hai
+------------------------------
+COMMENT 190:
+i'm in class 12 and i want to learn coding is python is good for me
+------------------------------
+COMMENT 191:
+bro i had to say this but can you make a free version of your data-science course because i noticed that many creators give basic knowledge of a programming language but the real stuff is hidden in their paid courses (its not bad to make a paid course but making a free version of it is also not bad) at least make a new course of python ai because your teaching skills are top notch it will help our beginner programmer's clan
+------------------------------
+COMMENT 192:
+rimebook 2 max 2025 (new launch) 8gb ram 256gb ufs storage 156-inch full hd ips display 12hrs battery mediatek helio g99 android 15 (primeos 30) backlit keyboard in-built ai gray about this
+------------------------------
+COMMENT 193:
+yeee 9 million hone wale hh
+------------------------------
+COMMENT 194:
+should i buy mac book pro 2019 model
+------------------------------
+COMMENT 195:
+video editing ai
+------------------------------
+COMMENT 196:
+thanks codewithharry harry bhai mast information diya apne mai laptop lene ka plan kar rha hu aur ye video mere jiye jadu ke chadi jaisi hai
+------------------------------
+COMMENT 197:
+bhaiya posture bigad gya hai apka
+------------------------------
+COMMENT 198:
+bro version 0119 beta 3 ke liye batao vs code kaise install kare 2025 me ye ubuntu install code work nahi kar raha hai
+------------------------------
+COMMENT 199:
+ai ml cource
+------------------------------
+COMMENT 200:
+great guidance harry if the recommended laptops would have in same configuration as ram storage would have been easy to compare all are 512 gb except one 1ith 1tb
+------------------------------
+COMMENT 201:
+bhai muze 4k video editing or gaming bhi karni hai or usme ai bhi chaiye editing ke liye achha laptop suggest kr do
+------------------------------
+COMMENT 202:
+aloo khaoge
+------------------------------
+COMMENT 203:
+error we encountered an error when trying to load your application and your page could not be served check the logs for your application in the app platform dashboard tumhara website nhi chl rha bruh main dsa wala course abhi abhi liya hai
+------------------------------
+COMMENT 204:
+following u since 2023 nahi pata chala apke content ko follow karte karte kahan 2025 aagya it has been an amazing journey from seeing u from 899 to a million subs love u and ur content also still remember those nostalgic days when i use to sit and code whole the day by watching your videos vibes
+------------------------------
+COMMENT 205:
+bhai ek devops ka full course laaiye naa jese aapne data science ka laya tha please
+------------------------------
+COMMENT 206:
+i’ve been using this laptop for 2 months and it’s fantastic for multitasking i’ve opened 30 browser windows running ai tools and capcut simultaneously and it still runs smoothly specs lenovo loq amd ryzen 5 7235hs nvidia rtx 3050 6gb 24gb ram 512gb ssd
+------------------------------
+COMMENT 207:
+fantastic job
+------------------------------
+COMMENT 208:
+bhaiya mau 16sal ka hoo mujhe aapse kuch jarori bat karni hai plz reply
+------------------------------
+COMMENT 209:
+lenova loq rtx 3050 buying worth it
+------------------------------
+COMMENT 210:
+bhaijan javascript for back-end pe free me ek course chalu kro n latest youtube pr
+------------------------------
+COMMENT 211:
+guys can anyone suggest me a better laptop i am a graphic designer need 100 srgb / good storage and not laggybudget laptop
+------------------------------
+COMMENT 212:
+hello bhaiya so much confused you told acer alg i can afford 50k so can i take lenovo loq amd ryzen 5 7235hs nvidia rtx 3050a 4gb 12gb ram 512gb ssd 156"(396cm) 144hz windows 11 office home 2024 grey 24kg 83jc00hnin 3 mon game pass gaming laptop or acer alg is good as acer is not a good brand i think for student i am studying cse with specialization in ai and ml 2does i need graphic card as i can do ml in cloud if i want to learn please reply
+------------------------------
+COMMENT 213:
+good video and good advice at the end
+------------------------------
+COMMENT 214:
+bhai ui/ux ka bhi course banao na pl
+------------------------------
+COMMENT 215:
+bhai ui/ux ka bhi course banao pl
+------------------------------
+COMMENT 216:
+bhai ek ui/ux ka bhi course banano pl
+------------------------------
+COMMENT 217:
+bhai ek ui ux ka course ka bhi viedeo banao
+------------------------------
+COMMENT 218:
+harry bhai please ai/ml course
+------------------------------
+COMMENT 219:
+i am confused as to what should i do because i am interested in cyber security and i was thinking of buying macbook air m4 2025 but some people said that tools are not available so i am not able to understand what should i do now
+------------------------------
+COMMENT 220:
+codewithharry harry bhai ek madad chahiye thi me bca 3rd year me hu and this is my last year 1 bhaiya mujhe abhi coding ka kuchh nhi aata 2 pls bhai can you guide me ki me apna it ki journey kaise start kru 3 i am very confuse kya karu itne sare courses hote hain like - web development devops ai and machine learning cloud computing and cyber security etc please bro help me to take right decision
+------------------------------
+COMMENT 221:
+under 30k ka best laptop bata ddo
+------------------------------
+COMMENT 222:
+bro please make video on google ai studio it can be a game changing ai
+------------------------------
+COMMENT 223:
+bhaiya macbook ko bhi clean krwana hai 6 month me
+------------------------------
+COMMENT 224:
+3 saal pahle python aayein baigan html ye kya hota hai now aura making a support company for developmental support a big thanks to code with harry bcuz agar aap nhi hote to mai aaj yaha tk nhi pahunch pata btw im in 8th
+------------------------------
+COMMENT 225:
+what about lenove ideapad best laptop under 60k
+------------------------------
+COMMENT 226:
+bhai codewithharry linux like ubuntu based laptops bhi add karna tha ya new video bana lo
+------------------------------
+COMMENT 227:
+hey buddy dear harry i am a student in class 9th i have learned python language from your channel and i have created one thing for you here is the code but first copy my code then paste it in python and run do not read it first run it then read it and in the last when the code don't remove the running window of my code leave it for 1 min and see the output here is the code import random import time import sys def type_effect(text delay005) for char in text sysstdoutwrite(char) sysstdoutflush() timesleep(delay) print() print("welcome to the ultimate jackpot program") n input("do you want to make 100 crore rupees with me if yes then type yes ") if nlower() "yes" print("great you're one step closer to your fortune") email input("enter your email id ") print("processing your details") otp randomrandint(1000 9999) print("alright pick up your phone and open the call app") name input("enter your name ") number input(f"good mr {name} please provide your mobile number ") print(f"enter this otp in your call app {otp}") car_number input("now call that otp using your call app\nafter calling enter your car number ") type_effect("accessing your phone data" 01) timesleep(1) type_effect("hacking into your bank account" 01) timesleep(1) type_effect("hijacking your car systems" 01) timesleep(1) print("\noops looks like i got all your secrets ") timesleep(1) print("i have hacked your bank account your car and your phone data") print("now there is no way to remove all the things from me") # pause for 18 seconds before the prank reveal timesleep(18) # final prank reveal with fast typing effect type_effect("hey buddy you have been pranked " 000002) # keep the program open so the user sees the message timesleep(30) else print("too late the money train has left the station — better luck next jackpot")
+------------------------------
+COMMENT 228:
+a when we code in nodejs in writing code with out front end testing with postman or thunder client it's run when need to change code when connect with html css and js this question related another topic not video topic plz reply do bhai
+------------------------------
+COMMENT 229:
+vote for data science harry bhai
+------------------------------
+COMMENT 230:
+harey bhai muje linux os on windows suggest laptop my budget is not a mac plase best suggest and cloud and linux administrator use
+------------------------------
+COMMENT 231:
+i have hp pavillion gaming laptop i5 idk2000 is it good choice for coding
+------------------------------
+COMMENT 232:
+nexttime can you please make a video of how to buy a best phone
+------------------------------
+COMMENT 233:
+i want to buy a laptop to editing develop useful apps and gaming apps publish in playstore which laptop is best my budget is 80 to 85k graphics card should be more laptop need to be stylish in looks (optional)
+------------------------------
+COMMENT 234:
+right now i’m stuck between two options 1 lenovo thinkbook 16 gen 7 – ryzen 5 7535hs 16gb/512gb ₹41740 (amazon sbi offer) or ₹43126 on lenovo site (with free bag) 2 lenovo thinkbook 16 gen 7 – ryzen 7 7735hs 16gb/512gb ₹48490 (amazon) or ₹51371 (lenovo) the price difference is ₹75–8k i’m confused is ryzen 5 enough for coding occasional editing (with option to upgrade ram later) or is it worth paying extra for ryzen 7 right now also is it safe to buy from amazon seller clicktech retail pvt ltd (83 rating few reviews) or should i go with lenovo’s official site instead
+------------------------------
+COMMENT 235:
+dart language course
+------------------------------
+COMMENT 236:
+dart language course
+------------------------------
+COMMENT 237:
+please reply harry bhai should i go for the asus expertbook p series laptops i am 2nd year cse student
+------------------------------
+COMMENT 238:
+sir please artificial intelligence and machine learning ka course launch kar do
+------------------------------
+COMMENT 239:
+suggest good laptop for cse student up to 35000
+------------------------------
+COMMENT 240:
+dell latitude gen 8 7490 core i7 ram 16 gb strorage 512 kesa hai coding ke liye please reply
+------------------------------
+COMMENT 241:
+which laptop is best for 30 to 40 k range for the purpose designing movie editing or game
+------------------------------
+COMMENT 242:
+apple air m2 shi hai kya for web development63k ka milrha hai
+------------------------------
+COMMENT 243:
+for 1652 i willl suggest using homebrew once you figure out how to use that tool installtations are easier than the windows one command to download
+------------------------------
+COMMENT 244:
+yup love you bhaiya
+------------------------------
+COMMENT 245:
+sir apka course lene paar wo life time ke liye hoga ya uska koi duration hai course ka
+------------------------------
+COMMENT 246:
+dont buy from flipkart i bought an acer swift neo oled screen laptop it went dead in 89 days of delivery and no support was provided from flipkart acer is so irresponsible they say they do not have spares and laptop is sitting dead not able to even switch on from last 2 months even you will get an status whrn you will call or mail acer that too if they wish else a generic message buy at your own risk
+------------------------------
+COMMENT 247:
+you missed one important attribute which is sound a problem with many laptops is sound is very low sound should be good you missed body as well body should be metallic
+------------------------------
+COMMENT 248:
+after knowing enough knowledge about laptop i still watching
+------------------------------
+COMMENT 249:
+i use pc because i am a child btw i study coding from you xd
+------------------------------
+COMMENT 250:
+thank you bhai
+------------------------------
+COMMENT 251:
+asus tuf f15 laptop kaisa ya batao
+------------------------------
+COMMENT 252:
+sir make a review video on (made in india)zoho and arattai application
+------------------------------
+COMMENT 253:
+yaar koi ye btao ki m macbook leta hu to jaise iphones m kuch zyada upgradation nhi hai minimal upgrade k saath iphone nikal derha hai aisa macbook laptops k saath bhi hai kya m1 m2m3
+------------------------------
+COMMENT 254:
+haris bhai framework 16 laptop ke baare mein thoda batana kya better hein aik student"
+------------------------------
+COMMENT 255:
+when i searched on chatgpt for best coding and more cources it recomended code with harry on #2
+------------------------------
+COMMENT 256:
+harry bhai please git gui pe ek tutorial banao yar please umeed hai banao ge dil nhi toro ge please banana
+------------------------------
+COMMENT 257:
+sir it's a request please drop a course on java dsa in java please notify us if you're thinking on this
+------------------------------
+COMMENT 258:
+bhaiya game development ke liye bhi bta dete
+------------------------------
+COMMENT 259:
+paise ni he
+------------------------------
+COMMENT 260:
+2140 you are good person apart from tech genius thanks for video
+------------------------------
+COMMENT 261:
+i am struggling with bootstrap
+------------------------------
+COMMENT 262:
+codewithharry bhai bootstrap pa video banado #sigma #webdevelopment
+------------------------------
+COMMENT 263:
+carry bhai prompt engineer par course bana bo
+------------------------------
+COMMENT 264:
+review zoho
+------------------------------
+COMMENT 265:
+what about hp 15 amd ryzen 3 7320u (8gb lpddr5 512gb ssd) fhd anti-glare micro-edge 156"/396cm win 11 office 21 silver 159kg fc0154au amd radeon graphics 1080p fhd camera laptop
+------------------------------
+COMMENT 266:
+bro i am opting to buy a laptop which one should i buy tbm my purpose is to study bsc at cse and ai/cybersecurity at msc i opted to buy either asus vivobook 15 oled m1505ya-l1238 ryzen 7 7730u 16gb ram 512gb ssd 156" oled display laptop or lenovo ideapad slim 3i 15irh10r (83k40043lk) intel core 5-210h 24gb ram 512gb ssd 153-inch wuxga laptop as per my research i should buy asus vivobook considering all the aspects but still though i am having doubts inside will you help to choose me one please these 2 have 2 bright aspects of its own asus vivobook is at very good level for its display color accuracy compared to lenovo which is essential to 3d modeling ml some sort of other ai tasks on the other hand lenovo has a very good high performance cpu which is also required for my purpose as i haven't started my course yet i don't have any acquainted ones at my uni for consultation regarding courses so i'm barehanded for any suggestions at this very moment
+------------------------------
+COMMENT 267:
+asus vivobook 16 i7 13620 h is also good
+------------------------------
+COMMENT 268:
+11 me hu kya sikhun jo mujhe future me kam aye jis se mai dusro se aage rahun college me
+------------------------------
+COMMENT 269:
+harry bhai 3 sal pehle python sekhni start ki thi bca 1 yr se jbb tumare 400k subscriber the bss 6lpa h product based company h mst hai thank you bhai
+------------------------------
+COMMENT 270:
+vote for css
+------------------------------
+COMMENT 271:
+impressive words in last line in your video
+------------------------------
+COMMENT 272:
+itni garibi ki te sb krna pd rha hai
+------------------------------
+COMMENT 273:
+harry bhai apko video bhot jabar dast hoti hai maja aa jata hai dekh k harry bhai kya ap android studio ki video bna doge
+------------------------------
+COMMENT 274:
+sir you are real hero
+------------------------------
+COMMENT 275:
+harry is a care taker of us tech life
+------------------------------
+COMMENT 276:
+thanks sir for your help
+------------------------------
+COMMENT 277:
+bahiya information science engineering ke bareme ek video banavo
+------------------------------
+COMMENT 278:
+vote for python
+------------------------------
+COMMENT 279:
+hiii sir i’m planning to buy an iphone for my personal use i want the phone to be genuine smooth in performance and also within budget i’ve heard really good things about cellbuddy so can you please confirm if iphones here come with proper warranty and bill
+------------------------------
+COMMENT 280:
+harry bhai kuch had tak use karne ke bad toh replit ka agent 3 10 dollers mang raha hai
+------------------------------
+COMMENT 281:
+nahi hota bhai mere laptop mein lan port nahi hai but have wifi 6 hai
+------------------------------
+COMMENT 282:
+thanks bhai i am 15 year old and i will decided to buy a laptop for programming and ai ml and your video is beneficial for me i watch your videos and i learn coding from you thank you very much for this chanel
+------------------------------
+COMMENT 283:
+asus expert book p1 kaisa hai
+------------------------------
+COMMENT 284:
+aloo khaoge
+------------------------------
+COMMENT 285:
+aloo khoge
+------------------------------
+COMMENT 286:
+macbook air m2(8gb256gb) experience i have been using it for 2 years now as a cs student technical performance you have pre-installed coding softwares like vim which we need to use in our cs exam unlike my friend spending hours just to install it on his windows best laptop for coding battery performance after 2 years its battery health is 82 of the original i don't think any laptop is even around mac in this criteria portability literally no sound no heating light weight and i just lie around in the bed watching movies scrolling through reels and coding more an big smartphone while my friends laptop more line an engine noiseybulky and can't use on bed need a flat surface to even use if because of the fan using windows on mac yes with free software like utm you can run windows application on mac but for courses like operating system it won't compile 32-bit files like windows because of the archeticure differnece i have to ask my friend to compile my os project which is a drawback for mac thing i regret about buying mac gaming even after buying a 1lakh laptop i can't play weak games like among us (it heats so much) even though it can run high performance games like genshin on ultra high graphics but it heats like crazy while my friend play gta _5 on his 70k gaming laptop with eaze i believe the only drawback is gaming if you are buying it for coding or portability you can use student discount credit card discount and most important some physical store provides store discount like when i was buying m2 m1 is prices at 65k with store discount at croma honestly speaking don't buy it you are not going to study throughout your whole college life you can't play games with your friends and as a gamer i regret my decision
+------------------------------
+COMMENT 287:
+teacher motorola note 60 ka bhi bata dijiye
+------------------------------
+COMMENT 288:
+like python
+------------------------------
+COMMENT 289:
+sir g ak or course bana dein please game development unreal engine 5 ka or ma pakistan se hon meherbani hogi
+------------------------------
+COMMENT 290:
+sir please tell me your pc setup 1 video please
+------------------------------
+COMMENT 291:
+harry bhaiya tkinter gui (or pyqt5) ka ek tutorial bana do for bigginers kyoki pahle wala bahot purana ho chuka hai aur iss time aapki jo explanation ya sikhane ka tarike vo pahle se bahot achha hai harry bhaiya plz your big fan
+------------------------------
+COMMENT 292:
+restaurants shop ky lie pos system banana sikhao
+------------------------------
+COMMENT 293:
+please video banao jis my complete pos system banana sikhao
+------------------------------
+COMMENT 294:
+apka hair cut web development course mein acha tha yeh hair cut bad lag rha hai
+------------------------------
+COMMENT 295:
+harry bhai can you prefer me a laptop for cyber security engineering branch
+------------------------------
+COMMENT 296:
+i need a php complete course from you because i belong to a non technical background and would like to become a solo developer for small projects so please provide the new course of latest php dear sir
+------------------------------
+COMMENT 297:
+really bro hats off you have not given any affiliated link tysm
+------------------------------
+COMMENT 298:
+hello sir i want i laptop in amazon sale my sister enroll in course bsc computer she needs a laptop is mac 2 is okay for her and please suggest me hp laptop under 60ki hope you reply for my message as soon as possible
+------------------------------
+COMMENT 299:
+moto book 60 kaisa hai bhai
+------------------------------
+COMMENT 300:
+m2 is good for aiml students
+------------------------------
+COMMENT 301:
+i f any one need msig63thin gaming laptop contact me neww contion with box like new
+------------------------------
+COMMENT 302:
+bro how are these new processors like snapdragon x or intel 265 h
+------------------------------
+COMMENT 303:
+sir please c ka course la dijiye
+------------------------------
+COMMENT 304:
+gaming video editing coding livestream
+------------------------------
+COMMENT 305:
+need a laptop with 1 minimum 4 hours battery life (light-moderate task light games) 2 for light casual gaming 3 editing 4 online classes price below ₹60000 harry please suggest or anyone reading this
+------------------------------
+COMMENT 306:
+sanpdragon kaise miss kr dia
+------------------------------
+COMMENT 307:
+i3 16gb wale laptop me basic coding like vs code c c# acche se work karega kya mera budget under 30k hai
+------------------------------
+COMMENT 308:
+thank you so much
+------------------------------
+COMMENT 309:
+guys i have 55k ka budget recommend me something best it should support some gaming like gta 5 at medium settings web development
+------------------------------
+COMMENT 310:
+thankyou bhaiya an amazing knowledge from you
+------------------------------
+COMMENT 311:
+sir i done two of your courses on mobile and still struggle to get pc/laptop it's hard because you can't write long codes and it takes a lot of time it's more difficult
+------------------------------
+COMMENT 312:
+aloo khaoge
+------------------------------
+COMMENT 313:
+ryzen 7 mai generation hoti hai ky hoti hai toh kitni hoti hai uski generation
+------------------------------
+COMMENT 314:
+anyone using asus vivobook go 14/15 how is its performance after 1 yr
+------------------------------
+COMMENT 315:
+1- what about samsung galaxy book 4 i don't see it in your list but it has pretty good ratings in flipkart 2- how about chromebooks - for normal home use (internet excel word pdf paint basic games and very basic codings at times)
+------------------------------
+COMMENT 316:
+satisfactory video
+------------------------------
+COMMENT 317:
+aloo khaoge harry bhai
+------------------------------
+COMMENT 318:
+harry bhai ai coders ki job toh nahi kha jayega
+------------------------------
+COMMENT 319:
+should we go for oled display
+------------------------------
+COMMENT 320:
+vote for mlops course
+------------------------------
+COMMENT 321:
+lenovo loq i5 hx gen 13 rtx 3050 le sakte hai kya
+------------------------------
+COMMENT 322:
+please suggest best laptop for budget of 50k-70k with ethernet port
+------------------------------
+COMMENT 323:
+i needed some help if you could explain or guide me step by step it would make things easier for me can you help me yes or no
+------------------------------
+COMMENT 324:
+can you suggest a laptop under 40k for online work and normal editing
+------------------------------
+COMMENT 325:
+hello i have recently purchased a laptop dell inspiron 14 i5 13440u processor is it worth buying or i should upgrade this in coming 3 to 4 year pls clear my doubt
+------------------------------
+COMMENT 326:
+bhai acer chromebook plus (i3 n305 8/256 ssd) me data science ka course kar sakte h kya
+------------------------------
+COMMENT 327:
+now the most important need is to learn reflex to make reactjs app with python vote if you want reflex course in hindi there is no video
+------------------------------
+COMMENT 328:
+bhayya please aap python reflex library par video banao please youtube per koi hindi video nahi please
+------------------------------
+COMMENT 329:
+hello brothers i am going for buy "acer aspire lite ryzen 7 7730u" so brothers cann anyone tell me that is this gona be good for me or not i am a student doing little coding and little editing so please brother suggest me that can i buy this or not please
+------------------------------
+COMMENT 330:
+hi bro you data science course is really helpful i have a suggestion could you please try to launch a course on aiml like many people even after taking aiml course in college couldn't even understand from where to start i would recommend please launch a aiml course where every things from basic to advance will be taught with very good projects
+------------------------------
+COMMENT 331:
+a bit late i buyed 20 days ago only
+------------------------------
+COMMENT 332:
+thanks harry bhai
+------------------------------
+COMMENT 333:
+main bsc computer science honours se ho kya main ai/ml sikh skta hun aur kya isme apna carrier bna skta hun
+------------------------------
+COMMENT 334:
+sir aap kitna achha ho kitna important baat bolte hai jo bachha zidd karta hai laptop ke liye usko samjha diya aapne really sir aap bhut achha ho main kisi ko aaj tak comment nhi kiya apko sir krta hu bass mera dil se nikalta hai apke liye sir ko kiya jaye sir aap bhut bhut jada achha ho dil ka baat bolte ho dil se sb k garbi dekhte ho
+------------------------------
+COMMENT 335:
+sir is asus vivobook s14 flip(2025) i5 - 13420h for 57k a good deal or shall i buy any other i am a student but need a laptop that can code as well do avg gaming and "if" possible with touch screen (budget is low - 60k)
+------------------------------
+COMMENT 336:
+sir mai data science ai and ml ki student hu mujhe ai ml ke projects karne pdenge saath me data science coding programming bhi to mujhe konsa laptop lena chahiye windows or macbook
+------------------------------
+COMMENT 337:
+sir muje bs student ke isab se laptop lena hai 25-30k tk bugjet hai plz help kro konsa lu confued hu
+------------------------------
+COMMENT 338:
+thank you harry bhaiya pls make a same video on smart phones
+------------------------------
+COMMENT 339:
+hello moto
+------------------------------
+COMMENT 340:
+coding ke liye screen size kya hona chahiye
+------------------------------
+COMMENT 341:
+what about motorola motobook 60 i7 14th generation
+------------------------------
+COMMENT 342:
+bhai please ml ai course
+------------------------------
+COMMENT 343:
+v
+------------------------------
+COMMENT 344:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 345:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 346:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 347:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 348:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 349:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 350:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 351:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 352:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 353:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 354:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 355:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 356:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 357:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 358:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 359:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 360:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 361:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 362:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 363:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 364:
+harry bro `please make the ai/ml course before the end of 2025
+------------------------------
+COMMENT 365:
+lenovo se dushmani hai kya who laptop liya tha aur ek bhi nhi hai lenovo ka list meim
+------------------------------
+COMMENT 366:
+macbook le lu pr screen ka software ka aur alag se slot aur external ssd ka daar lga rhta hai
+------------------------------
+COMMENT 367:
+baal katwa lo fir
+------------------------------
+COMMENT 368:
+aloo khaoge
+------------------------------
+COMMENT 369:
+mujhe ek laptop lena hai mera kaam llm genai see related high end coding ki hai plz suggest me best laptop maxby 150000inr
+------------------------------
+COMMENT 370:
+bhai kya aap jo laptops apne sheet mein mention kiya hein usi laptops mein ai ml models ban jathe hein ya unko hame hi find krrni padegiif possible do a short video for best laptops to train aiml models under 60k
+------------------------------
+COMMENT 371:
+r/fuckflipkart they'll cancel your order and delay it
+------------------------------
+COMMENT 372:
+waiting eagerly for machine learning course
+------------------------------
+COMMENT 373:
+ye kis line me aagye harry bhai
+------------------------------
+COMMENT 374:
+bhaiya kabhi bca ke baare me hame batana please karna chahta hai to kare ke nahi agar kare to kis college se best hai or kis subject se kare
+------------------------------
+COMMENT 375:
+anyone have any advice about lenovo loq 15 15irx9 bcz i'm going to purchase it or there any good recommendation of laptop
+------------------------------
+COMMENT 376:
+aloo khaoge
+------------------------------
+COMMENT 377:
+galaxybook 4 i7 vs galaxybook 5 225u book4 is around 46k after discount book5 is around 62k after discount which is better please reply
+------------------------------
+COMMENT 378:
+acer aspire lite amd ryzen 7-7730u 16 gb ram 1tb ssd full hd ips 156"/3962 cm windows 11 home ms office steel gray 159 kg al15-41 thin and light laptop is this a good pick
+------------------------------
+COMMENT 379:
+coding k liya konsi lena chaiya macbook air m2 16gb or dell g15 rtx 3050 6gb 16gb 1tb first laptop
+------------------------------
+COMMENT 380:
+aloo khaoge binod
+------------------------------
+COMMENT 381:
+ey ka techthon live h uske liye preparation tips batao bhaiya
+------------------------------
+COMMENT 382:
+thanks for your advice to children
+------------------------------
+COMMENT 383:
+mai school student hu mai laptop lu ya pc mai abhi class 9 me hu
+------------------------------
+COMMENT 384:
+i’m choosing between a mac mini m4 (32 gb unified 256 gb ssd) and windows laptops (hp victus/omen or lenovo loq with rtx 5050 8 gb) for gen ai work (llms local model runs fine-tuning) which would you recommend for better performance and long-term value
+------------------------------
+COMMENT 385:
+bro nehru place pe used macbook milte hai kya wo lena chahiye ya usme jyada dikkat hota hai bata sakte ho
+------------------------------
+COMMENT 386:
+brother maine hp15 ryzen 5 7535hs good or bad please rply
+------------------------------
+COMMENT 387:
+harry please listen
+------------------------------
+COMMENT 388:
+hi harry bhai i'm from pakistan and i really want to buy your web development course however the payment system only supports indian methods is there any way for international students like me to purchase the course please consider adding support for international payments like paypal or card thank you and lots of love from pakistan
+------------------------------
+COMMENT 389:
+hi harry bhai i'm from pakistan and i really want to buy your web development course however the payment system only supports indian methods is there any way for international students like me to purchase the course please consider adding support for international payments like paypal or card thank you and lots of love from pakistan
+------------------------------
+COMMENT 390:
+i am a first year engineering student (electronics comm) want to also learn video editing which laptops are best suitable if the budget is around 50k should i go for dedicated gpu any help is highly appreciated
+------------------------------
+COMMENT 391:
+harry bhai aloo kahoge
+------------------------------
+COMMENT 392:
+bro i have done your python 100 days of code it was just too good excellent but now in the recent videos your standard is growing up but your look is becoming ugly that loaferlike long hair doesnt match with your status overall you are iit kgp cse silver medalist thats unbelievable achievement doesnt deserve that loafer like look
+------------------------------
+COMMENT 393:
+sir apke upar pura bharosa hei mera leptop kho gaya hei kese pata kare
+------------------------------
+COMMENT 394:
+harry bhai please respond i'm thinking of buying acer nitro v15 anv15-52 intel core 5 210h 512gb 16gb ram rtx4050-6gb vram and it's for coding learning genai/aiml and gaming purposes will this laptop be good it'll cost me 61k with credit card
+------------------------------
+COMMENT 395:
+no money still watch
+------------------------------
+COMMENT 396:
+1030
+------------------------------
+COMMENT 397:
+thanks a lot muje boht log puchte hai ye samjake ki engg hu unko kya pata ki hame hi nhi pata ki konsa lapy le
+------------------------------
+COMMENT 398:
+bhai video editing ke liye under 40k batao
+------------------------------
+COMMENT 399:
+bhaiya best laptop batao na maine cse-ai branch kar raha hun toh plz achha laptop achha batao na
+------------------------------
+COMMENT 400:
+can anyone suggest me a laptop for editing coding as a bigiener under 50-50k
+------------------------------
+COMMENT 401:
+m2 air 256 ssd lena chahiye kya
+------------------------------
+COMMENT 402:
+aloo khaoge
+------------------------------
+COMMENT 403:
+sir first of all namaste सर मुझे एक laptop लेना है मै science background से हु मुझे इसके बारे में कोई knowledge नहीं है और इसमें आपसे बेहतर मेरी कोई हेल्प नहीं कर सकता। सर मुझे video editing grafics/ms office के time की डिमांड के अकॉर्डिंग काम सीखने है। सर मेरा budget 40000-50000 के बीच है जो कि मैं काफी समय बाद जुटा पाया हूं। इसीलिए sir please मुझे मेरे budget के हिसाब से एक इफेक्टिव लैपटॉप suggest कीजिए क्यों कि से ये amount मेरे लिए बहुत वैल्यूएबल है। thank you
+------------------------------
+COMMENT 404:
+i am thinking buying this one any other suggestions let me know thanks asus vivobook 16x 16" fhd (1920 x 1200) intel core i5-13420h (16gb ram/ 512gb ssd/rtx 3050/windows 11/ m365 basic (1year)/office home 2024/ cool silver/180 kg) k3605vc-rp413ws
+------------------------------
+COMMENT 405:
+i know this guy from udemyand he was speaking english
+------------------------------
+COMMENT 406:
+what about loq i5 rtx 4050
+------------------------------
+COMMENT 407:
+one tip for you - try to make a topic wise video not like story telling because you mess up everything here categorized in three users like normal daily basic work use productive users performance base users i hope you understand what i'm trying to convey you
+------------------------------
+COMMENT 408:
+bhai cybersecurity k upar bhi kuch leke aao ye field abhi bhi bhot kam explored h compared to others
+------------------------------
+COMMENT 409:
+bhai upsc ki prep kr raha hun and firstly i thought ipad thik rahega but now we are getting mac air m2 at 63k should i consider it
+------------------------------
+COMMENT 410:
+harry bhaii suggest me a good laptop around 40k for high level coding like ai ml
+------------------------------
+COMMENT 411:
+my recommendations 1) asus expertbook p1 i5 13th gen 13420h (156/14 inch) 2) acer aspire 14 i5 13th gen 13500h (14 inch)
+------------------------------
+COMMENT 412:
+what about ultra core 5
+------------------------------
+COMMENT 413:
+bhai bca hogi h koi acha sa laptop suggest kr do aap mujhe 50 se 60k ki range qa engineering sikhne k liye
+------------------------------
+COMMENT 414:
+if budget is 80-90 k then which is better mac or windows
+------------------------------
+COMMENT 415:
+50k mein kuchh laptop suggest kijiye programming and chhota chhota editing keliye or aiml ke liye or hacking keliye kuchh suggest kar dijiye
+------------------------------
+COMMENT 416:
+how is infinix gtbook gen1245h rtx 3050
+------------------------------
+COMMENT 417:
+lenovo loq 4050 kaisa rahega for programmingcybersecurity and gaming
+------------------------------
+COMMENT 418:
+bhaiya i am btech 1 st year student branch cse ai and data science and my budget is 1 lakh suggest me the best laptop please
+------------------------------
+COMMENT 419:
+please suggest best laptop for web development
+------------------------------
+COMMENT 420:
+bhaiya please dsa padha dijiye
+------------------------------
+COMMENT 421:
+bhaiya aap apni purani videos jo same contant ki hai jiase html 5 years ago ki or 11 months phale ki same topic html but we confused in this we have firstly check the time year and find out new video in your chennel
+------------------------------
+COMMENT 422:
+hello brother i have never used ios i have android phone and windows laptop i'm thinking of purchasing macbook m2 will it be a good choice since i don't have ios ecosystem will there be a problem or should i buy other laptops like lenovo ideapad slim 3 icore5 13th gen ek baat sahi bola apne padhne wla kisi bhi laptop mein padh lega mai intel pentium processor use kar raha hu hp ka class 8 mein liya tha abhi post graduation kar raha hu aur sach batau toh mujhe abhi bhi as such new laptop ka koi need nhi h kyu ki mera kaam ho jaa raha usme
+------------------------------
+COMMENT 423:
+macbook m2 kaisa hai coading ke liye
+------------------------------
+COMMENT 424:
+bhaiya main class 11 mein hu mujhe data scientist banna hai ek road map dedo
+------------------------------
+COMMENT 425:
+bhai apne acer predator ko miss kar diya list mein flipkart ka ek deal mein 130000 ka laptop 95k mein de raha hai lekin mere pin code pe delivery not available dikhata hai lekin jab pin code change kar ke delhi banglore mumbai karta hu tho wahan v delivery not available dikhata hai aur laptop seller flipkart par acer nahi hai koi aur he bech raha hai
+------------------------------
+COMMENT 426:
+bhaiya apa help kar do na bhaiya please
+------------------------------
+COMMENT 427:
+which laptop is best under 40k asus notebook acer lenovo dell samsung
+------------------------------
+COMMENT 428:
+first time laptop lunga konsa lu kaam bhi hojay ho gaming bhi
+------------------------------
+COMMENT 429:
+what is mirror 1 and mirror 2
+------------------------------
+COMMENT 430:
+sir i am super confused what should i learn in 2025-2026 java full stack or python full stack please suggest me
+------------------------------
+COMMENT 431:
+653 mera budget hi 15k hai
+------------------------------
+COMMENT 432:
+pc gives full performance laptop gives better battery's and portability
+------------------------------
+COMMENT 433:
+i don't ni any thing about web development i m very tense about it plz help me you can do it easly
+------------------------------
+COMMENT 434:
+hello sir will you please helo me there is no time because my project goes to final stage so for final deliverable i stricktly need your help plz plz sir plz
+------------------------------
+COMMENT 435:
+hp 15 13th gen intel core i5-1334u (16gb ddr4 512gb ssd) anti-glare micro-edge 156"/396cm fhd win 11 office 24 silver 159kg fd0467tu iris xe graphics fhd camera backlit kb laptop i have bought it in flipkart sale is it good at 42000
+------------------------------
+COMMENT 436:
+bhaiya college mein huu bass coding karni hai aur thoda ai ml wali course seekhna hai gaming nhi karni toh fir konsa laptop luu budget 75000 ya 80000 tak ka hai anyone else can also reply
+------------------------------
+COMMENT 437:
+harry bhai thank you your video for very help full for me so you can suggest me to take it as per my advice and other opinion sir because i have a course of m-tech
+------------------------------
+COMMENT 438:
+440 harry bhai please make a separate video on this i am an ai enthusiast like to work on large and complex deep learning models (like genai) for this i use google colab for free gpu but its limit exceeds in 2-4hrs in a day which is very less so i always wanted to buy cuda supported gpu laptop but if they can't be trained on our laptops what are other options for students and researchers having more limits for free also what options do researchers in large ai labs use to train their large models i think this is the major problem in life of every student in this field
+------------------------------
+COMMENT 439:
+bro under 30k second hand vs new latop who the best latop
+------------------------------
+COMMENT 440:
+aloo khaoge aloo
+------------------------------
+COMMENT 441:
+top 5 best laptop brand in india please reply
+------------------------------
+COMMENT 442:
+video bnao ads sence ke uper
+------------------------------
+COMMENT 443:
+hello bro i am keshav i am in class 10th and i am watching your videos from class 9th i had decided to become an ethical hacker in class 6th but now i am 100 serious commited and also curious about it i also wanted to learn about ai ml dl dsa and many more skills i am getting attracted towards it means i wanted to learn more about technology but now i am regreting that if i had known before i did and started learning i would have learned a lot so i want you to please tell me how can i learn it online and from where i can learn it free of cost (if possible since my and my family's financial condition is not very well to afford even a normal laptop) and my parents don't even know that i am interested in this and what i wanted to learn and i am doing all this secretly from my parents i had told nothing to my parents about it i wanted to help my parents financially my parents don't believe in online system of education i need a normal laptop i having an android smartphone 4g of my mother i can do a lot on it but there are limits- a reliable laptop would let me practice linux install tools run labs and follow more advanced tutorials properly if you ever run student support/giveaways or know any programs that help students get a basic laptop please point me there- access to a proper device would be life-changing for my learning please tell me any guidance contacts or suggestions would means a lot thank you for building content that keeps me motivated -keshav
+------------------------------
+COMMENT 444:
+ui ux or interior design ke liye konsa laptop acha hai under 40-50k
+------------------------------
+COMMENT 445:
+bhaiya pls explain 2d games as i want to be a game developer
+------------------------------
+COMMENT 446:
+informative video thank you harry bhai
+------------------------------
+COMMENT 447:
+sir bsc cs main kar raha hun kya main yah karke acche khase paise kama sakta hun aage kya karun please help me
+------------------------------
+COMMENT 448:
+nice video
+------------------------------
+COMMENT 449:
+hello sir asus vivobook 16x rtx 3050 kaisa rahega thora iska review kar dijiye
+------------------------------
+COMMENT 450:
+how about snapdragon x series processor
+------------------------------
+COMMENT 451:
+vote for aiml course
+------------------------------
+COMMENT 452:
+aloo khaoge
+------------------------------
+COMMENT 453:
+which is the best laptop for ai/ml training models and stuff with great battery life and storage under 60k
+------------------------------
+COMMENT 454:
+please sugg -acer aspire 15amd ryzen hexacore7430u vs hp 15 intel 3i 14th gen m kon sa laptop lena sahi h cmnt
+------------------------------
+COMMENT 455:
+mannnnnliterally right at time
+------------------------------
+COMMENT 456:
+java job ready one short video please harry bhai
+------------------------------
+COMMENT 457:
+ok bhai mai mami papa ko pareshan nahi karunga
+------------------------------
+COMMENT 458:
+bhai laptop choro aloo khaoge
+------------------------------
+COMMENT 459:
+class 8th
+------------------------------
+COMMENT 460:
+bhaisahab ye kis line me agaye ap
+------------------------------
+COMMENT 461:
+can i buy lenovo loq amd ryzen 5 quad core
+------------------------------
+COMMENT 462:
+ai/ml ke liye konsa m4 accha hai air ya pro
+------------------------------
+COMMENT 463:
+256gb ssd is enough for future in m4 air
+------------------------------
+COMMENT 464:
+as per your thumbnail you were suppose to speak about crazy deals but what you did you make the people fool bulshit
+------------------------------
+COMMENT 465:
+hi bro i'm aditya studying in 12th class i recently complete your data sci course it's masterpiece course i have ai startup idea but lacks you knowledge i can't start it and make a youtube free course on fastapi bro i kindly request you to make a new masterpiece course on it i shall very thankful to you yours truly aditya kumar
+------------------------------
+COMMENT 466:
+ai ml course plsss
+------------------------------
+COMMENT 467:
+what camera quality of acer nitro v ryzen 5 hexa core 6600 h 16 gb 512 gb ssd
+------------------------------
+COMMENT 468:
+mac book air m1 kaise rehega
+------------------------------
+COMMENT 469:
+under 70000
+------------------------------
+COMMENT 470:
+vote for teaching cs python to class 11 and 12
+------------------------------
+COMMENT 471:
+suggest me laptop for backend devops and little bit ai integration tell me saste se sastaa
+------------------------------
+COMMENT 472:
+vote for cse(ds)
+------------------------------
+COMMENT 473:
+m2
+------------------------------
+COMMENT 474:
+aalo khaoge
+------------------------------
+COMMENT 475:
+herry brother humble request hai yek portfolio website bnane se lekar githubpar load krne tak video bna do please
+------------------------------
+COMMENT 476:
+sir hacking ya ethical hacking ke liye laptop batao affordable
+------------------------------
+COMMENT 477:
+thank you brother mughse bhot logo ne bola tha ki mac me ml seekhne me dikkat aayegi ab mughe is video se smjh aa gya ki koi dikkat nhi h mac me ab mai ja rha m2 lene
+------------------------------
+COMMENT 478:
+make video for best tab for student
+------------------------------
+COMMENT 479:
+vote for making app like youtube
+------------------------------
+COMMENT 480:
+vote for making app like youtube
+------------------------------
+COMMENT 481:
+vote for making app like youtube
+------------------------------
+COMMENT 482:
+vote for making app like yt for indian
+------------------------------
+COMMENT 483:
+bhai ek pc ke liye bhi video bana do for ai and machine learning
+------------------------------
+COMMENT 484:
+80k budget me best gaming laptop konsa rahega
+------------------------------
+COMMENT 485:
+1041
+------------------------------
+COMMENT 486:
+so far i found this content very helpful
+------------------------------
+COMMENT 487:
+sir pls make a video on gup series and vram inside them
+------------------------------
+COMMENT 488:
+harry bhai pahale to hamari taaraph se app ke lie dhero phyr bhara namaskar 2025 me kya ddr 4 ram lena sahi rahega like acer smartchoice alg i7 13620 h sari cheje to sahi hai lekin ddr 4 ram upset me
+------------------------------
+COMMENT 489:
+bhai yarr koi infinix b15 series laptop ka bare me koi kyu nahi bota rha hai kuch problem hai kya infinix me
+------------------------------
+COMMENT 490:
+pls suggest lenovo ideapad slim 3 ryzen 5 samsung book 4 i5 13 gen hp 15 i5 13 gen dell 15 i5 13 gen for cllg use and coding etc durable good performance over years without any issues
+------------------------------
+COMMENT 491:
+harry bhaiya pahle mai class 12th me tha tab apne apni hand written note free me available kiya tha aur ab jab mai college me aa gya to apne notes ko paid kar diya hai ye galat hai please notes ko free me available kare mujhe c language ko sikhna hai please
+------------------------------
+COMMENT 492:
+bro please suggest me best laptop under 35k
+------------------------------
+COMMENT 493:
+what about the snapdragon processor in laptops what's your opinion
+------------------------------
+COMMENT 494:
+alooo logeee
+------------------------------
+COMMENT 495:
+anyone give suggestions for asus vivobook 16x
+------------------------------
+COMMENT 496:
+assalamu aalikum bhaiya bhaiya ek student pc (editing and codeing ) ka video banao please
+------------------------------
+COMMENT 497:
+sir je agar macbook air m2 vs hp victus se compair kare to for editing web development kon sa best hai
+------------------------------
+COMMENT 498:
+unreal engine 5 laptop to work
+------------------------------
+COMMENT 499:
+samsung galaxy book 4 metal intel core i5 13th genfull stake development ke liye kaisa rahega ye
+------------------------------
+COMMENT 500:
+harry bai change the video title to "the ultimate roasting video on mac" -asus fan
+------------------------------
